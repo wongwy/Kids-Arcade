@@ -1,2 +1,2 @@
 # Kids-Arcade
-Games for Wesley and Chester
+Collection of games for W and C
